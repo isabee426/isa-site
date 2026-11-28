@@ -42,6 +42,7 @@ export const interests = [
 ];
 
 export const news = [
+  { date: "Nov 2026", text: "My first-author FT-GRPO paper was accepted to Findings of EACL 2027." },
   { date: "Oct 2026", text: "Committed my first-author FT-GRPO paper to EACL 2027 after ACL Rolling Review." },
   { date: "Aug 2026", text: "Submitted my first-author paper on attention probes in GRPO rewards to ACL Rolling Review." },
   { date: "Jun 2026", text: "Finished my B.S. in Computer Science at UC Santa Cruz." },
@@ -71,7 +72,7 @@ export const publications: Publication[] = [
       { name: "Cihang Xie", href: "https://cihangxie.github.io/" },
       { name: "Yuyin Zhou", href: "https://yuyinzhou.github.io/" },
     ],
-    venue: "Committed to EACL 2027 · ACL Rolling Review, Aug 2026",
+    venue: "EACL 2027 (Findings)",
     summary:
       "Reasoning VLMs trained with GRPO can fall into repetition collapse when their attention drifts off the image. A frozen probe on visual attention (0.796 AUROC) is used only to break reward ties, never to override task correctness; we call this FT-GRPO. It also recovers a learning signal from fully tied groups, where vanilla GRPO gives no gradient at all.",
     highlights: ["+3.4 in-domain accuracy", "+6.3 on MathVision", "~⅓ less repetition", "Qwen3-VL-8B, full fine-tune"],
