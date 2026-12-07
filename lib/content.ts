@@ -18,7 +18,7 @@ export const profile = {
   role: "Machine Learning Researcher",
   affiliation: "UC Santa Cruz",
   focus: ["RL alignment", "visual reasoning", "model reliability"],
-  seeking: "Open to research roles in AI safety and model behavior",
+  seeking: "Open to research roles in post-training and AI safety",
 };
 
 export const about = [
