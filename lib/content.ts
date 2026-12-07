@@ -9,7 +9,7 @@ export const links = {
   trainloopPaper: "/arc-agi-execution-bottleneck.pdf",
   intelArticle:
     "https://medium.com/@oarevalo/improve-battery-life-and-performance-using-the-intel-battery-life-diagnostics-tool-86689f0f6a9f",
-  ftGrpoPreprint: "/breaking-the-loop-deanon.pdf",
+  ftGrpoPreprint: "https://arxiv.org/abs/2612.06666",
 };
 
 export const profile = {
@@ -76,7 +76,7 @@ export const publications: Publication[] = [
     summary:
       "Reasoning VLMs trained with GRPO can fall into repetition collapse when their attention drifts off the image. A frozen probe on visual attention (0.796 AUROC) is used only to break reward ties, never to override task correctness; we call this FT-GRPO. It also recovers a learning signal from fully tied groups, where vanilla GRPO gives no gradient at all.",
     highlights: ["+3.4 in-domain accuracy", "+6.3 on MathVision", "~⅓ less repetition", "Qwen3-VL-8B, full fine-tune"],
-    links: links.ftGrpoPreprint ? [{ label: "pdf", href: links.ftGrpoPreprint }] : [],
+    links: links.ftGrpoPreprint ? [{ label: "arXiv", href: links.ftGrpoPreprint }] : [],
     figure: "tiebreak",
   },
   {
