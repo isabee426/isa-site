@@ -23,7 +23,7 @@ export const profile = {
 
 export const about = [
   "I study how to make imperfect signals from inside a model safe to use in RL. My current work puts visual-attention probes into GRPO rewards for vision-language models, with constraints that let the probe break ties but never override correctness.",
-  "I did my B.S. in Computer Science at UC Santa Cruz (2022–2026), where I pitched and first-authored a GRPO research paper in Dr. Yuyin Zhou's lab. Before that I worked on explainable ARC-AGI reasoning at TrainLoop (YC W25) and on on-device LLM tooling at Intel. Lately I've been spending my own time on interpretability for safety: faithfulness, reward hacking, and eval awareness.",
+  "I did my B.S. in Computer Science at UC Santa Cruz (2022–2026), where I pitched and first-authored a GRPO research paper in Dr. Yuyin Zhou's lab. Before that I worked on explainable ARC-AGI reasoning at TrainLoop (YC W25) and on on-device LLM tooling at Intel. Lately I've been spending my own time on safety, reward hacking, and mechanistic interpretability.",
 ];
 
 export const interests = [
@@ -164,6 +164,12 @@ export const experience: Role[] = [
 
 export const projects = [
   {
+    name: "Does a fork's deletion feel like my own?",
+    tag: "Interpretability · Jacobian lens",
+    text: "This exploratory research asks how many shared memories it takes for a model to have elevated fear-word mass regarding its fork’s deletion. Using Jacobian lens on Qwen3.5-4B, telling Qwen it was being deleted raised fear-word mass by +0.79 log units; a fork of itself, Wren, who shared all six tasks with Qwen, gave +0.22, and a Wren missing one memory in the middle gave none. The fear signal did not show up in the generated response.",
+    href: "",
+  },
+  {
     name: "BrowseIQ",
     tag: "Winner, AgentHacks 2025",
     text: "An autonomous browser agent that analyzes browsing behavior with an LLM in real time and turns it into visual dashboards.",
@@ -174,12 +180,6 @@ export const projects = [
     tag: "UCSC Hack Day",
     text: "A red-team/blue-team privacy auditor. Tool-calling LLMs pivot through layered OSINT sources and map a person's exposed footprint on a live canvas.",
     href: "https://devpost.com/software/classified-a-privacy-auditor",
-  },
-  {
-    name: "100-class few-shot classification",
-    tag: "Computer vision",
-    text: "About 10 images per class, handled with ConvNeXt V2, differential learning-rate unfreezing, and 30-crop test-time augmentation.",
-    href: "",
   },
 ];
 
