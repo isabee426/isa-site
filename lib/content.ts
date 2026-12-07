@@ -45,10 +45,12 @@ export const news = [
   { date: "Nov 2026", text: "My first-author FT-GRPO paper was accepted to Findings of EACL 2027." },
   { date: "Oct 2026", text: "Committed my first-author FT-GRPO paper to EACL 2027 after ACL Rolling Review." },
   { date: "Aug 2026", text: "Submitted my first-author paper on attention probes in GRPO rewards to ACL Rolling Review." },
-  { date: "Jun 2026", text: "Finished my B.S. in Computer Science at UC Santa Cruz." },
+  { date: "Mar 2026", text: "Graduated early with my B.S. in Computer Science from UC Santa Cruz." },
   { date: "Mar 2026", text: "Spoke on Baskin Engineering's undergraduate research panel at UCSC." },
   { date: "2025", text: "Wrote a research report at TrainLoop on explainable ARC-AGI v2 reasoning, showing GPT-5-nano's bottleneck is visual execution, not reasoning." },
   { date: "2025", text: "BrowseIQ won AgentHacks 2025." },
+  { date: "May 2025", text: "Joined Intel as an ML Software Engineering Intern, building a Haystack RAG pipeline to pull CPU anomalies from system logs." },
+  { date: "Sept 2023", text: "Joined ACM at UCSC as an ML researcher, testing BERT against Universal Trigger Token attacks." },
 ];
 
 export type Person = { name: string; me?: boolean; href?: string };
@@ -116,9 +118,9 @@ export type Role = {
 export const experience: Role[] = [
   {
     org: "UC Santa Cruz",
-    role: "First-Author ML Researcher · Dr. Yuyin Zhou's lab",
+    role: "Machine Learning Student Researcher (EACL Findings) · Dr. Yuyin Zhou's lab",
     place: "Santa Cruz, CA",
-    dates: "Jan 2026 – Present",
+    dates: "Jan 2026 – Nov 2026",
     logo: "/logos/ucsc.png",
     points: [
       "Pitched the project in office hours, then built all of it: the Verl training setup, RL configs, data ingestion, controls, and multi-arm ablations on 8×A100 and 2×H200 (the paper's 8B runs are all on 2×H200).",
@@ -145,7 +147,7 @@ export const experience: Role[] = [
     logo: "/logos/intel.svg",
     points: [
       "Built a Haystack RAG pipeline (LLaMA-3.2) that pulls CPU anomalies from large JSON system logs, plus a deterministic Python validator to catch hallucinations.",
-      "Wrote Intel's first internal documentation for hosting open-source models on integrated GPUs with SYCL.",
+      "Wrote Intel's first internal documentation for hosting open-source models on integrated GPUs with Ollama and SYCL.",
     ],
     link: { label: "BLDT v3.0 write-up", href: links.intelArticle },
   },
